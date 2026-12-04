@@ -1,5 +1,13 @@
 # Docker — Dockeriza tu proyecto Web Minimalista
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Licencia-Sin%20especificar-666666?style=flat-square" alt="Licencia sin especificar" />
+  <img src="https://img.shields.io/badge/Docker-Dockerfile-2496ED?style=flat-square&amp;logo=docker&amp;logoColor=white" alt="Docker · Dockerfile" />
+  <img src="https://img.shields.io/badge/HTML-Sitio%20est%C3%A1tico-E34F26?style=flat-square&amp;logo=html5&amp;logoColor=white" alt="HTML · Sitio estático" />
+</p>
+
+Práctica de contenedores sobre la web minimalista del bootcamp. El Dockerfile sirve el contenido estático con nginx.
+
 ## Introducción
 
 En esta práctica vas a utilizar el proyecto **Web Minimalista** que ya tienes desarrollado.
